@@ -105,6 +105,7 @@
 | [0076-minimum-window-substring](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0076-minimum-window-substring/) | Hard |
 | [0132-palindrome-partitioning-ii](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0132-palindrome-partitioning-ii/) | Hard |
 | [0214-shortest-palindrome](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0214-shortest-palindrome/) | Hard |
+| [0402-remove-k-digits](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0415-add-strings](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0415-add-strings/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0424-longest-repeating-character-replacement/) | Medium |
 | [0686-repeated-string-match](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0686-repeated-string-match/) | Medium |
@@ -165,6 +166,7 @@
 ## Greedy
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0402-remove-k-digits](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [4008-minimum-initial-strength-to-defeat-all-monsters](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/4008-minimum-initial-strength-to-defeat-all-monsters/) | Medium |
 ## Prefix Sum
@@ -188,6 +190,7 @@
 | [0085-maximal-rectangle](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0155-min-stack](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0402-remove-k-digits](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0856-score-of-parentheses/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
@@ -196,6 +199,7 @@
 | ------- | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0085-maximal-rectangle/) | Hard |
+| [0402-remove-k-digits](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
