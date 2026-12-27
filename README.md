@@ -192,6 +192,7 @@
 | [0173-binary-search-tree-iterator](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
 | [0402-remove-k-digits](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0402-remove-k-digits/) | Medium |
 | [0856-score-of-parentheses](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0856-score-of-parentheses/) | Medium |
+| [0901-online-stock-span](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0901-online-stock-span/) | Medium |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0921-minimum-add-to-make-parentheses-valid/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Monotonic Stack
@@ -200,6 +201,7 @@
 | [0084-largest-rectangle-in-histogram](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0084-largest-rectangle-in-histogram/) | Hard |
 | [0085-maximal-rectangle](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0085-maximal-rectangle/) | Hard |
 | [0402-remove-k-digits](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0402-remove-k-digits/) | Medium |
+| [0901-online-stock-span](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0901-online-stock-span/) | Medium |
 | [1008-construct-binary-search-tree-from-preorder-traversal](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/1008-construct-binary-search-tree-from-preorder-traversal/) | Medium |
 ## Range Minimum/Maximum Query
 | Problem Name | Difficulty |
@@ -293,6 +295,7 @@
 | ------- | ------- |
 | [0155-min-stack](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0155-min-stack/) | Medium |
 | [0173-binary-search-tree-iterator](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0173-binary-search-tree-iterator/) | Medium |
+| [0901-online-stock-span](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0901-online-stock-span/) | Medium |
 ## Iterator
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -382,4 +385,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0023-merge-k-sorted-lists/) | Hard |
+## Data Stream
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0901-online-stock-span](https://github.com/Sarthaki2005/Leetcode-Contests-Solutions/tree/main/0901-online-stock-span/) | Medium |
 <!---LeetCode Topics End-->
