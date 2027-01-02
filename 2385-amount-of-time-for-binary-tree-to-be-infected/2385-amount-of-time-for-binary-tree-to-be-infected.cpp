@@ -12,39 +12,42 @@
 class Solution {
 public:
     int amountOfTime(TreeNode* root, int start) {
-        //mark the parents
-        map<TreeNode*,TreeNode*> parent;
-        TreeNode* st;
-        queue<TreeNode*> q;
-        q.push(root);
-        parent[root]=NULL;
-        while(!q.empty()){
-            auto node=q.front();
-            if(node->val==start) st=node;
-            q.pop();
-            if(node->left) {q.push(node->left); parent[node->left]=node;}
-            if(node->right) {q.push(node->right); parent[node->right]=node;}
-
-            
-        }
+        if(!root) return 0;
         int time=0;
-        map<TreeNode*,int> visited;
-        queue<TreeNode*> pq;
-        pq.push(st);
-        visited[st]=1;
-        while(!pq.empty()){
-             int size=pq.size();
-             while(size--){
-                auto node=pq.front();
-                pq.pop();
-                if(parent[node]!=NULL && !visited[parent[node]]) {pq.push(parent[node]); visited[parent[node]]=1;}
-                if(node->left && !visited[node->left]) {pq.push(node->left); visited[node->left]=1;}
-                if(node->right && !visited[node->right]) {pq.push(node->right); visited[node->right]=1;}
+        queue<TreeNode*> q;
+        TreeNode* target;
+        map<TreeNode*,TreeNode*> parent;
+        parent[root]=NULL;
+        q.push(root);
+        while(!q.empty()){
+            TreeNode* node=q.front();
+            q.pop();
+            if(node->val==start) target=node;
+            if(node->left) {q.push(node->left);parent[node->left]=node;}
+            if(node->right) {q.push(node->right);parent[node->right]=node;}
 
-
-             }
-             time++;
         }
+        q={};
+        map<TreeNode*,int> vis;
+        q.push(target);
+        vis[target]=1;
+        
+        while(!q.empty()){
+            time++;
+            int size=q.size();
+            for(int i=0;i<size;i++){
+            TreeNode* node=q.front();
+            q.pop();
+            if(parent[node] && !vis[parent[node]]) {q.push(parent[node]); vis[parent[node]]=1;}
+            if(node->left && !vis[node->left]) {q.push(node->left);vis[node->left]=1;}
+            if(node->right && !vis[node->right]) {q.push(node->right); vis[node->right]=1;}
+            }
+
+
+
+        }
+        
         return time-1;
+
     }
 };
